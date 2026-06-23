@@ -1,0 +1,43 @@
+# Dépendances et builds
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Variables d'environnement et secrets — NE JAMAIS COMMITER
+.env
+.env.*
+!.env.example
+
+# Clés, certificats, licences privées
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+credentials.json
+secrets.json
+*.secret
+.npmrc
+
+# Logs et caches locaux
+*.log
+npm-debug.log*
+.npm/
+.cache/
+.turbo/
+.vercel/
+
+# OS et éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Tests / couverture
+coverage/
